@@ -1,5 +1,0 @@
-Table,Id,Occurrence,Field,Expect,Operation,Value,Label
-SpEffectParam,112000000,1,staminaRecoverChangeSpeed,0,set,9,Life Ring
-SpEffectParam,112000100,1,staminaRecoverChangeSpeed,0,set,9,Life Ring+1
-SpEffectParam,112000200,1,staminaRecoverChangeSpeed,0,set,9,Life Ring+2
-SpEffectParam,112000300,1,staminaRecoverChangeSpeed,0,set,9,Life Ring+3

@@ -17,7 +17,7 @@ internal sealed class Verify(byte[] stock, byte[] mod, IReadOnlyDictionary<(stri
         verify.CheckCamera();
         verify.CheckBosses();
         verify.CheckFlasks();
-        verify.CheckAccessory();
+        verify.CheckAccessoryEffects();
         verify.CheckPackage(result.Output, result.Graphics ?? throw new InvalidDataException("Missing graphics."));
         Console.WriteLine("Regression tests passed.");
     }
@@ -42,7 +42,8 @@ internal sealed class Verify(byte[] stock, byte[] mod, IReadOnlyDictionary<(stri
             int additions = name == "EquipParamGoods" ? 2 * FlaskTiers : 0;
             Check(patched.Count == original.Count + additions, name + " row count");
             Check(original.Rows.Keys.All(patched.Rows.ContainsKey), name + " missing row");
-            if (name is "NpcThinkParam" or "Magic" or "SwordArtsParam" || original.Count == 0)
+            if (name is "NpcThinkParam" or "Magic" or "SwordArtsParam" or
+                "Bullet" or "BehaviorParam_PC" or "AtkParam_Pc" or "EquipParamAccessory" || original.Count == 0)
                 Check(stock.AsSpan(original.Start, original.Size).SequenceEqual(mod.AsSpan(patched.Start, patched.Size)),
                     name + " must remain byte-identical");
         }
@@ -149,30 +150,22 @@ internal sealed class Verify(byte[] stock, byte[] mod, IReadOnlyDictionary<(stri
         Check(redirected == 1647 && retained == 16, $"flask references: {redirected} redirected, {retained} retained");
     }
 
-    private void CheckAccessory()
+    private void CheckAccessoryEffects()
     {
-        // Independent byte offsets ensure only recovery changes and the HP bonus survives.
-        const int effectOffset = 0, recoveryOffset = 184;
-        var effects = after["SpEffectParam"];
-        foreach (var (item, effect) in new[] { (20000, 112000000), (20001, 112000100), (20002, 112000200), (20003, 112000300) })
+        var original = before["SpEffectParam"];
+        var patched = after["SpEffectParam"];
+        foreach (int id in new[] { 112000000, 112000100, 112000200, 112000300 })
         {
-            int accessory = after["EquipParamAccessory"].Offset(new RowKey(item));
-            Check(ToInt32(mod, accessory + effectOffset) == effect, $"accessory {item}");
-            var key = new RowKey(effect);
-            int original = before["SpEffectParam"].Offset(key);
-            var row = stock.AsSpan(original, effects.Width).ToArray();
-            Check(ToInt32(row, recoveryOffset) == 0, $"stock recovery {effect}");
-            TryWriteBytes(row.AsSpan(recoveryOffset), 9);
-            Check(row.AsSpan().SequenceEqual(mod.AsSpan(effects.Offset(key), effects.Width)),
-                $"accessory recovery and preserved HP {effect}");
+            var row = new RowKey(id);
+            Check(stock.AsSpan(original.Offset(row), original.Width).SequenceEqual(
+                mod.AsSpan(patched.Offset(row), patched.Width)), $"unchanged accessory effect {id}");
         }
     }
 
     private void CheckPackage(string output, Graphics.Result graphics)
     {
-        Check(Value("Bullet", new RowKey(500), "initVellocity") == 37.5m, "arrow velocity");
         Check(Directory.GetFiles(output, "*", SearchOption.AllDirectories).Length == 115, "package file count");
-        Check(Convert.ToHexString(SHA256.HashData(mod)) == "31203781A10DF1F555DD2ABDAC5F0214C8BBC1CD9E2FF70B53F8DC26DA4C857C",
+        Check(Convert.ToHexString(SHA256.HashData(mod)) == "2E2A0EE0EE16D7E04657A10839CC218E75B0EDDB810019F0BB04D3E033CB9B06",
             "decoded regulation digest");
         Check(graphics.Digest == "12A1EA7112DA9E922AC4AD900FFFAF78E2C652443EE06711D700E15ED7F03035", "decoded assets digest");
     }
