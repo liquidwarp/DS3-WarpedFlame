@@ -15,10 +15,11 @@
 - Lorian's two forms and Lothric each receive a separate reduction. The same applies to Friede and Ariandel, and to both possible hosts of the Demon Prince. The additional Abyss Watchers keep their original HP.
 - The Champion's Gravetender and Halflight derive HP from their builds. Their `SpEffectParam.maxHpRate` multipliers drop from 2.2 to 0.726 and from 2.6 to 0.858, respectively.
 
-## Estus
+## Estus and Siegbräu
 
 - The player's **[Estus and Ashen Estus Flasks](patches/91-flasks.csv)** no longer consume charges. `EquipParamGoods.isConsume` changes from 1 to 0 on all 22 charged variants through +10. Empty flasks and recovery amounts stay unchanged.
 - **NPCs** retain limited HP and FP recovery. In `CharaInitParam`, 1,148 Estus references and 499 Ashen Estus references point to [consumable copies](patches/91-flasks.copies.csv) 98000-98010 and 98100-98110, respectively.
+- **[Movement](src/Game.cs).** Players and humanoid NPCs can drink Estus, Ashen Estus and Siegbräu without slowing down. Siegbräu remains consumable.
 
 ## Arrows and bolts
 
