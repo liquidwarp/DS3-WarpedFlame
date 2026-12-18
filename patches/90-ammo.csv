@@ -1,0 +1,9 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+EquipParamWeapon,400000,1,saleValue,10,set,3,Standard Arrow
+EquipParamWeapon,400300,1,saleValue,50,set,13,Large Arrow
+EquipParamWeapon,400400,1,saleValue,100,set,25,Feather Arrow
+EquipParamWeapon,400600,1,saleValue,5,set,1,Wood Arrow
+EquipParamWeapon,404000,1,saleValue,30,set,8,Standard Bolt
+EquipParamWeapon,404100,1,saleValue,100,set,25,Heavy Bolt
+EquipParamWeapon,404200,1,saleValue,150,set,38,Sniper Bolt
+EquipParamWeapon,404300,1,saleValue,10,set,3,Wood Bolt

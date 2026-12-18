@@ -1,0 +1,27 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+SwordArtsParam,200,1,useMagicPoint_R1,17,scale,0.8,Stance
+SwordArtsParam,200,1,useMagicPoint_R2,20,scale,0.8,Stance
+SwordArtsParam,201,1,useMagicPoint_L2,13,scale,0.8,Stomp
+SwordArtsParam,201,1,useMagicPoint_R2,13,scale,0.8,Stomp
+SwordArtsParam,205,1,useMagicPoint_R1,17,scale,0.8,Stance
+SwordArtsParam,205,1,useMagicPoint_R2,20,scale,0.8,Stance
+SwordArtsParam,206,1,useMagicPoint_R1,17,scale,0.8,Lion Stance
+SwordArtsParam,206,1,useMagicPoint_R2,20,scale,0.8,Lion Stance
+SwordArtsParam,300,1,useMagicPoint_R1,17,scale,0.8,Stance
+SwordArtsParam,300,1,useMagicPoint_R2,20,scale,0.8,Stance
+SwordArtsParam,307,1,useMagicPoint_L2,12,scale,0.8,Stomp
+SwordArtsParam,307,1,useMagicPoint_R2,17,scale,0.8,Stomp
+SwordArtsParam,308,1,useMagicPoint_L2,12,scale,0.8,Stomp
+SwordArtsParam,308,1,useMagicPoint_R2,15,scale,0.8,Stomp
+SwordArtsParam,400,1,useMagicPoint_L2,10,scale,0.8,Stomp
+SwordArtsParam,400,1,useMagicPoint_R2,15,scale,0.8,Stomp
+SwordArtsParam,405,1,useMagicPoint_L2,10,scale,0.8,Stomp
+SwordArtsParam,405,1,useMagicPoint_R2,20,scale,0.8,Stomp
+SwordArtsParam,406,1,useMagicPoint_L2,10,scale,0.8,Stomp
+SwordArtsParam,406,1,useMagicPoint_R2,16,scale,0.8,Stomp
+SwordArtsParam,407,1,useMagicPoint_L2,10,scale,0.8,Stomp
+SwordArtsParam,407,1,useMagicPoint_R2,18,scale,0.8,Stomp
+SwordArtsParam,500,1,useMagicPoint_R1,15,scale,0.8,Stance
+SwordArtsParam,500,1,useMagicPoint_R2,15,scale,0.8,Stance
+SwordArtsParam,1901,1,useMagicPoint_R1,9,scale,0.8,Puncture
+SwordArtsParam,1901,1,useMagicPoint_R2,9,scale,0.8,Puncture

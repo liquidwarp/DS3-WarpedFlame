@@ -1,0 +1,99 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+AtkParam_Pc,2500105,1,AtkSuperArmorCorrection,155,scale,1.1,Bastard Sword - 1H Heavy #1 Max
+AtkParam_Pc,2500115,1,AtkSuperArmorCorrection,155,scale,1.1,Bastard Sword - 1H Heavy #2 Max
+AtkParam_Pc,2500305,1,AtkSuperArmorCorrection,165,scale,1.1,Bastard Sword - 2H Heavy #1 Max
+AtkParam_Pc,2500315,1,AtkSuperArmorCorrection,165,scale,1.1,Bastard Sword - 2H Heavy #2 Max
+AtkParam_Pc,2501105,1,AtkSuperArmorCorrection,175,scale,1.1,AtkParam_Pc 2501105
+AtkParam_Pc,2501115,1,AtkSuperArmorCorrection,175,scale,1.1,AtkParam_Pc 2501115
+AtkParam_Pc,2501305,1,AtkSuperArmorCorrection,185,scale,1.1,AtkParam_Pc 2501305
+AtkParam_Pc,2502105,1,AtkSuperArmorCorrection,155,scale,1.1,Flamberge - 1H Heavy #1 Max
+AtkParam_Pc,2502115,1,AtkSuperArmorCorrection,155,scale,1.1,Flamberge - 1H Heavy #2 Max
+AtkParam_Pc,2502305,1,AtkSuperArmorCorrection,165,scale,1.1,Flamberge - 2H Heavy #1 Max
+AtkParam_Pc,2502315,1,AtkSuperArmorCorrection,165,scale,1.1,Flamberge - 2H Heavy #2 Max
+AtkParam_Pc,2503105,1,AtkSuperArmorCorrection,155,scale,1.1,Hollowslayer Greatsword - 1H Heavy #1 Max
+AtkParam_Pc,2503115,1,AtkSuperArmorCorrection,155,scale,1.1,Hollowslayer Greatsword - 1H Heavy #2 Max
+AtkParam_Pc,2503305,1,AtkSuperArmorCorrection,165,scale,1.1,Hollowslayer Greatsword - 2H Heavy #1 Max
+AtkParam_Pc,2503315,1,AtkSuperArmorCorrection,165,scale,1.1,Hollowslayer Greatsword - 2H Heavy #2 Max
+AtkParam_Pc,2505105,1,AtkSuperArmorCorrection,155,scale,1.1,Claymore - 1H Heavy #1 Max
+AtkParam_Pc,2505115,1,AtkSuperArmorCorrection,155,scale,1.1,Claymore - 1H Heavy #2 Max
+AtkParam_Pc,2505305,1,AtkSuperArmorCorrection,165,scale,1.1,Claymore - 2H Heavy #1 Max
+AtkParam_Pc,2505315,1,AtkSuperArmorCorrection,165,scale,1.1,Claymore - 2H Heavy #2 Max
+AtkParam_Pc,2508105,1,AtkSuperArmorCorrection,155,scale,1.1,Wolf Knight's Greatsword - 1H Heavy #1 Max
+AtkParam_Pc,2508305,1,AtkSuperArmorCorrection,155,scale,1.1,Wolf Knight's Greatsword - 2H Heavy #1 Max
+AtkParam_Pc,2513105,1,AtkSuperArmorCorrection,130,scale,1.1,Moonlight Greatsword - 1H Heavy #1 (Charged)
+AtkParam_Pc,2513115,1,AtkSuperArmorCorrection,130,scale,1.1,Moonlight Greatsword - 1H Heavy #2 (Charged)
+AtkParam_Pc,2513305,1,AtkSuperArmorCorrection,155,scale,1.1,Moonlight Greatsword - 2H Heavy #1 (Charged)
+AtkParam_Pc,2513315,1,AtkSuperArmorCorrection,155,scale,1.1,Moonlight Greatsword - 2H Heavy #2 (Charged)
+AtkParam_Pc,2516105,1,AtkSuperArmorCorrection,155,scale,1.1,Executioner's Greatsword
+AtkParam_Pc,2516115,1,AtkSuperArmorCorrection,155,scale,1.1,Executioner's Greatsword
+AtkParam_Pc,2516305,1,AtkSuperArmorCorrection,165,scale,1.1,Executioner's Greatsword
+AtkParam_Pc,2516315,1,AtkSuperArmorCorrection,165,scale,1.1,Executioner's Greatsword
+AtkParam_Pc,2517105,1,AtkSuperArmorCorrection,155,scale,1.1,Drakeblood Greatsword
+AtkParam_Pc,2518105,1,AtkSuperArmorCorrection,155,scale,1.1,Onyx Blade
+AtkParam_Pc,2518115,1,AtkSuperArmorCorrection,155,scale,1.1,Onyx Blade
+AtkParam_Pc,2518305,1,AtkSuperArmorCorrection,165,scale,1.1,Onyx Blade
+AtkParam_Pc,2518315,1,AtkSuperArmorCorrection,165,scale,1.1,Onyx Blade
+AtkParam_Pc,2519105,1,AtkSuperArmorCorrection,155,scale,1.1,Gael's Greatsword
+AtkParam_Pc,2519115,1,AtkSuperArmorCorrection,155,scale,1.1,Gael's Greatsword
+AtkParam_Pc,2519305,1,AtkSuperArmorCorrection,165,scale,1.1,Gael's Greatsword
+AtkParam_Pc,2519315,1,AtkSuperArmorCorrection,165,scale,1.1,Gael's Greatsword
+AtkParam_Pc,2600105,1,AtkSuperArmorCorrection,155,scale,1.1,Greatsword - 1H Heavy #1 Max
+AtkParam_Pc,2600115,1,AtkSuperArmorCorrection,155,scale,1.1,Greatsword - 1H Heavy #2 Max
+AtkParam_Pc,2600305,1,AtkSuperArmorCorrection,165,scale,1.1,Greatsword - 2H Heavy #1 Max
+AtkParam_Pc,2600315,1,AtkSuperArmorCorrection,165,scale,1.1,Greatsword - 2H Heavy #2 Max
+AtkParam_Pc,2601105,1,AtkSuperArmorCorrection,155,scale,1.1,Greatsword - 1H Heavy #1 Max
+AtkParam_Pc,2601305,1,AtkSuperArmorCorrection,165,scale,1.1,Greatsword - 2H Heavy #1 Max
+AtkParam_Pc,2602105,1,AtkSuperArmorCorrection,175,scale,1.1,Black Knight Greatsword - 1H Heavy #1 Max
+AtkParam_Pc,2602305,1,AtkSuperArmorCorrection,185,scale,1.1,Black Knight Greatsword - 2H Heavy #1 Max
+AtkParam_Pc,2603105,1,AtkSuperArmorCorrection,155,scale,1.1,Astora Greatsword - 1H Heavy #1 Max
+AtkParam_Pc,2603305,1,AtkSuperArmorCorrection,155,scale,1.1,Astora Greatsword - 2H Heavy #1 Max
+AtkParam_Pc,2604305,1,AtkSuperArmorCorrection,165,scale,1.1,Lorian's Greatsword
+AtkParam_Pc,2605105,1,AtkSuperArmorCorrection,155,scale,1.1,Zweihander - 1H Heavy #1 Max
+AtkParam_Pc,2610105,1,AtkSuperArmorCorrection,155,scale,1.1,Fume Ultra Greatsword
+AtkParam_Pc,2610115,1,AtkSuperArmorCorrection,155,scale,1.1,Fume Ultra Greatsword
+AtkParam_Pc,2610305,1,AtkSuperArmorCorrection,165,scale,1.1,Fume Ultra Greatsword
+AtkParam_Pc,2610315,1,AtkSuperArmorCorrection,165,scale,1.1,Fume Ultra Greatsword
+AtkParam_Pc,2611105,1,AtkSuperArmorCorrection,130,scale,1.1,Profaned Greatsword
+AtkParam_Pc,2611115,1,AtkSuperArmorCorrection,155,scale,1.1,Profaned Greatsword
+AtkParam_Pc,2611305,1,AtkSuperArmorCorrection,155,scale,1.1,Profaned Greatsword
+AtkParam_Pc,2611315,1,AtkSuperArmorCorrection,156,scale,1.1,Profaned Greatsword
+AtkParam_Pc,2612305,1,AtkSuperArmorCorrection,165,scale,1.1,AtkParam_Pc 2612305
+AtkParam_Pc,2613305,1,AtkSuperArmorCorrection,165,scale,1.1,Lothric Knight Greatsword
+AtkParam_Pc,2614105,1,AtkSuperArmorCorrection,155,scale,1.1,Cathedral Knight Greatsword
+AtkParam_Pc,2614115,1,AtkSuperArmorCorrection,155,scale,1.1,Cathedral Knight Greatsword
+AtkParam_Pc,2614305,1,AtkSuperArmorCorrection,165,scale,1.1,Cathedral Knight Greatsword
+AtkParam_Pc,2614315,1,AtkSuperArmorCorrection,165,scale,1.1,Cathedral Knight Greatsword
+AtkParam_Pc,3200105,1,AtkSuperArmorCorrection,155,scale,1.1,Greataxe - 1H Heavy #1 Max
+AtkParam_Pc,3200115,1,AtkSuperArmorCorrection,155,scale,1.1,Greataxe - 1H Heavy #2 Max
+AtkParam_Pc,3200305,1,AtkSuperArmorCorrection,165,scale,1.1,Greataxe - 2H Heavy #1 Max
+AtkParam_Pc,3200315,1,AtkSuperArmorCorrection,165,scale,1.1,Greataxe - 2H Heavy #2 Max
+AtkParam_Pc,3203105,1,AtkSuperArmorCorrection,185,scale,1.1,Black Knight's Greataxe - 1H Heavy #1 Max
+AtkParam_Pc,3203115,1,AtkSuperArmorCorrection,185,scale,1.1,Black Knight's Greataxe - 1H Heavy #2 Max
+AtkParam_Pc,3203305,1,AtkSuperArmorCorrection,195,scale,1.1,Black Knight's Greataxe - 2H Heavy #1 Max
+AtkParam_Pc,3203315,1,AtkSuperArmorCorrection,195,scale,1.1,Black Knight's Greataxe - 2H Heavy #2 Max
+AtkParam_Pc,3210105,1,AtkSuperArmorCorrection,155,scale,1.1,Yhorm's Great Machete
+AtkParam_Pc,3210115,1,AtkSuperArmorCorrection,155,scale,1.1,Yhorm's Great Machete
+AtkParam_Pc,3210305,1,AtkSuperArmorCorrection,165,scale,1.1,Yhorm's Great Machete
+AtkParam_Pc,3210315,1,AtkSuperArmorCorrection,165,scale,1.1,Yhorm's Great Machete
+AtkParam_Pc,3213105,1,AtkSuperArmorCorrection,155,scale,1.1,Great Machete
+AtkParam_Pc,3213115,1,AtkSuperArmorCorrection,155,scale,1.1,Great Machete
+AtkParam_Pc,3213305,1,AtkSuperArmorCorrection,165,scale,1.1,Great Machete
+AtkParam_Pc,3213315,1,AtkSuperArmorCorrection,165,scale,1.1,Great Machete
+AtkParam_Pc,3500105,1,AtkSuperArmorCorrection,155,scale,1.1,Great Mace - 1H Heavy #1 Max
+AtkParam_Pc,3500115,1,AtkSuperArmorCorrection,155,scale,1.1,Great Mace - 1H Heavy #2 Max
+AtkParam_Pc,3500305,1,AtkSuperArmorCorrection,165,scale,1.1,Great Mace - 2H Heavy #1 Max
+AtkParam_Pc,3500315,1,AtkSuperArmorCorrection,165,scale,1.1,Great Mace - 2H Heavy #2 Max
+AtkParam_Pc,3503105,1,AtkSuperArmorCorrection,155,scale,1.1,Smough's Great Hammer - 1H Heavy #1 Max
+AtkParam_Pc,3503305,1,AtkSuperArmorCorrection,165,scale,1.1,Smough's Great Hammer - 2H Heavy #1 Max
+AtkParam_Pc,3506105,1,AtkSuperArmorCorrection,15,scale,1.1,Large Club - 1H Heavy #1 Max
+AtkParam_Pc,3506305,1,AtkSuperArmorCorrection,165,scale,1.1,Large Club - 2H Heavy #1 Max
+AtkParam_Pc,3507105,1,AtkSuperArmorCorrection,155,scale,1.1,Great Club - 1H Heavy #1 Max
+AtkParam_Pc,3507305,1,AtkSuperArmorCorrection,165,scale,1.1,Great Club - 2H Heavy #1 Max
+AtkParam_Pc,3520105,1,AtkSuperArmorCorrection,155,scale,1.1,Pickaxe - 1H Heavy #1 Max
+AtkParam_Pc,3520115,1,AtkSuperArmorCorrection,155,scale,1.1,Pickaxe - 1H Heavy #2 Max
+AtkParam_Pc,3520305,1,AtkSuperArmorCorrection,165,scale,1.1,Pickaxe - 2H Heavy #1 Max
+AtkParam_Pc,3520315,1,AtkSuperArmorCorrection,165,scale,1.1,Pickaxe - 2H Heavy #2 Max
+AtkParam_Pc,5100105,1,AtkSuperArmorCorrection,155,scale,1.1,Carthus Curved Greatsword - 1H Heavy #1 Max
+AtkParam_Pc,5100115,1,AtkSuperArmorCorrection,155,scale,1.1,Carthus Curved Greatsword - 1H Heavy #2 Max
+AtkParam_Pc,5100305,1,AtkSuperArmorCorrection,165,scale,1.1,Carthus Curved Greatsword - 2H Heavy #1 Max
+AtkParam_Pc,5100315,1,AtkSuperArmorCorrection,165,scale,1.1,Carthus Curved Greatsword - 2H Heavy #1 Max

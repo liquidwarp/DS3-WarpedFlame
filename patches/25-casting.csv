@@ -1,0 +1,11 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+Magic,1200000,1,refIdFpCost1,3,scale,0.75,Farron Dart
+Magic,1210000,1,refIdFpCost1,4,scale,0.75,Great Farron Dart
+Magic,1300000,1,refIdFpCost1,7,scale,0.75,Soul Arrow
+Magic,1301000,1,refIdFpCost1,10,scale,0.75,Great Soul Arrow
+Magic,1302000,1,refIdFpCost1,11,scale,0.75,Heavy Soul Arrow
+Magic,1303000,1,refIdFpCost1,14,scale,0.75,Great Heavy Soul Arrow
+Magic,2400000,1,refIdFpCost1,10,scale,0.75,Fireball
+Magic,2402000,1,refIdFpCost1,14,scale,0.75,Fire Orb
+Magic,3550000,1,refIdFpCost1,23,scale,0.75,Lightning Spear
+Magic,3551000,1,refIdFpCost1,32,scale,0.75,Great Lightning Spear

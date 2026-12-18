@@ -1,0 +1,397 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+BehaviorParam_PC,102500000,1,stamina,25,scale,0.85,Bastard Sword - 1H Light #1
+BehaviorParam_PC,102500010,1,stamina,25,scale,0.85,Bastard Sword - 1H Light #2
+BehaviorParam_PC,102500020,1,stamina,25,scale,0.85,Bastard Sword - 1H Light #3
+BehaviorParam_PC,102500100,1,stamina,40,scale,0.85,Bastard Sword - 1H Heavy #1
+BehaviorParam_PC,102500105,1,stamina,50,scale,0.85,Bastard Sword - 1H Heavy #1 Max
+BehaviorParam_PC,102500110,1,stamina,40,scale,0.85,Bastard Sword - 1H Heavy #2
+BehaviorParam_PC,102500115,1,stamina,50,scale,0.85,Bastard Sword - 1H Heavy #2 Max
+BehaviorParam_PC,102500200,1,stamina,30,scale,0.85,Bastard Sword - 2H Light #1
+BehaviorParam_PC,102500210,1,stamina,30,scale,0.85,Bastard Sword - 2H Light #2
+BehaviorParam_PC,102500220,1,stamina,30,scale,0.85,Bastard Sword - 2H Light #3
+BehaviorParam_PC,102500300,1,stamina,43,scale,0.85,Bastard Sword - 2H Heavy #1
+BehaviorParam_PC,102500305,1,stamina,53,scale,0.85,Bastard Sword - 2H Heavy #1 Max
+BehaviorParam_PC,102500310,1,stamina,43,scale,0.85,Bastard Sword - 2H Heavy #2
+BehaviorParam_PC,102500315,1,stamina,53,scale,0.85,Bastard Sword - 2H Heavy #2 Max
+BehaviorParam_PC,102501100,1,stamina,40,scale,0.85,[80] Black Knight's Great Sword _ one-handed entertainment 1
+BehaviorParam_PC,102501105,1,stamina,50,scale,0.85,BehaviorParam_PC 102501105
+BehaviorParam_PC,102501110,1,stamina,40,scale,0.85,[80] Black Knight's Great Sword _ one-handed Entertainment 2
+BehaviorParam_PC,102501115,1,stamina,50,scale,0.85,BehaviorParam_PC 102501115
+BehaviorParam_PC,102501300,1,stamina,43,scale,0.85,[80] Black Knight's Great Sword _ two-handed entertainment 1
+BehaviorParam_PC,102501305,1,stamina,53,scale,0.85,BehaviorParam_PC 102501305
+BehaviorParam_PC,102502000,1,stamina,25,scale,0.85,Flamberge - 1H Light #1
+BehaviorParam_PC,102502010,1,stamina,25,scale,0.85,Flamberge - 1H Light #2
+BehaviorParam_PC,102502020,1,stamina,25,scale,0.85,Flamberge - 1H Light #3
+BehaviorParam_PC,102502100,1,stamina,40,scale,0.85,Flamberge - 1H Heavy #1
+BehaviorParam_PC,102502105,1,stamina,50,scale,0.85,Flamberge - 1H Heavy #1 Max
+BehaviorParam_PC,102502110,1,stamina,40,scale,0.85,Flamberge - 1H Heavy #2
+BehaviorParam_PC,102502115,1,stamina,50,scale,0.85,Flamberge - 1H Heavy #2 Max
+BehaviorParam_PC,102502200,1,stamina,30,scale,0.85,Flamberge - 2H Light #1
+BehaviorParam_PC,102502210,1,stamina,30,scale,0.85,Flamberge - 2H Light #2
+BehaviorParam_PC,102502220,1,stamina,30,scale,0.85,Flamberge - 2H Light #3
+BehaviorParam_PC,102502300,1,stamina,43,scale,0.85,Flamberge - 2H Heavy #1
+BehaviorParam_PC,102502305,1,stamina,53,scale,0.85,Flamberge - 2H Heavy #1 Max
+BehaviorParam_PC,102502310,1,stamina,43,scale,0.85,Flamberge - 2H Heavy #2
+BehaviorParam_PC,102502315,1,stamina,53,scale,0.85,Flamberge - 2H Heavy #2 Max
+BehaviorParam_PC,102503100,1,stamina,40,scale,0.85,Hollowslayer Greatsword - 1H Heavy #1
+BehaviorParam_PC,102503105,1,stamina,50,scale,0.85,Hollowslayer Greatsword - 1H Heavy #1 Max
+BehaviorParam_PC,102503110,1,stamina,40,scale,0.85,Hollowslayer Greatsword - 1H Heavy #2
+BehaviorParam_PC,102503115,1,stamina,50,scale,0.85,Hollowslayer Greatsword - 1H Heavy #2 Max
+BehaviorParam_PC,102503200,1,stamina,25,scale,0.85,Hollowslayer Greatsword - 2H Light #1
+BehaviorParam_PC,102503210,1,stamina,25,scale,0.85,Hollowslayer Greatsword - 2H Light #2
+BehaviorParam_PC,102503220,1,stamina,25,scale,0.85,Hollowslayer Greatsword - 2H Light #3
+BehaviorParam_PC,102503300,1,stamina,43,scale,0.85,Hollowslayer Greatsword - 2H Heavy #1
+BehaviorParam_PC,102503305,1,stamina,53,scale,0.85,Hollowslayer Greatsword - 2H Heavy #1 Max
+BehaviorParam_PC,102503310,1,stamina,43,scale,0.85,Hollowslayer Greatsword - 2H Heavy #2
+BehaviorParam_PC,102503315,1,stamina,53,scale,0.85,Hollowslayer Greatsword - 2H Heavy #2 Max
+BehaviorParam_PC,102504000,1,stamina,25,scale,0.85,[79] Moonlight _ one hand usually 1
+BehaviorParam_PC,102504010,1,stamina,25,scale,0.85,[79] Moonlight _ one hand usually two
+BehaviorParam_PC,102504020,1,stamina,25,scale,0.85,[79] Moonlight _ one hand usually three
+BehaviorParam_PC,102504100,1,stamina,40,scale,0.85,[79] Moonlight _ one-handed entertainment 1
+BehaviorParam_PC,102504110,1,stamina,40,scale,0.85,[79] Moonlight _ one-handed Entertainment 2
+BehaviorParam_PC,102504200,1,stamina,30,scale,0.85,[79] Moonlight _ hands usually one
+BehaviorParam_PC,102504210,1,stamina,30,scale,0.85,[79] Moonlight _ hands usually two
+BehaviorParam_PC,102504220,1,stamina,30,scale,0.85,[79] Moonlight _ hands usually three
+BehaviorParam_PC,102504300,1,stamina,43,scale,0.85,[79] Moonlight _ two-handed entertainment 1
+BehaviorParam_PC,102504310,1,stamina,43,scale,0.85,[79] Moonlight _ two-handed Entertainment 2
+BehaviorParam_PC,102505100,1,stamina,40,scale,0.85,Claymore - 1H Heavy #1
+BehaviorParam_PC,102505105,1,stamina,50,scale,0.85,Claymore - 1H Heavy #1 Max
+BehaviorParam_PC,102505110,1,stamina,40,scale,0.85,Claymore - 1H Heavy #2
+BehaviorParam_PC,102505115,1,stamina,50,scale,0.85,Claymore - 1H Heavy #2 Max
+BehaviorParam_PC,102505300,1,stamina,43,scale,0.85,Claymore - 2H Heavy #1
+BehaviorParam_PC,102505305,1,stamina,43,scale,0.85,Claymore - 2H Heavy #1 Max
+BehaviorParam_PC,102505310,1,stamina,43,scale,0.85,Claymore - 2H Heavy #2
+BehaviorParam_PC,102505315,1,stamina,43,scale,0.85,Claymore - 2H Heavy #2 Max
+BehaviorParam_PC,102507000,1,stamina,25,scale,0.85,[97] The Great King _ one hand usually
+BehaviorParam_PC,102507010,1,stamina,25,scale,0.85,[97] The great _ one hand usually two
+BehaviorParam_PC,102507020,1,stamina,25,scale,0.85,[97] The great _ one hand usually three
+BehaviorParam_PC,102507100,1,stamina,40,scale,0.85,[97] The great _ one-handed entertainment 1
+BehaviorParam_PC,102507110,1,stamina,40,scale,0.85,[97] The great _ one-handed Entertainment 2
+BehaviorParam_PC,102507200,1,stamina,30,scale,0.85,[97] Great _ hands usually one
+BehaviorParam_PC,102507210,1,stamina,30,scale,0.85,[97] Great _ Two hands usually 2
+BehaviorParam_PC,102507220,1,stamina,30,scale,0.85,[97] The great _ Two hands usually three
+BehaviorParam_PC,102507300,1,stamina,43,scale,0.85,[97] Great _ two-handed entertainment 1
+BehaviorParam_PC,102507310,1,stamina,43,scale,0.85,[97] Great _ two-handed Entertainment 2
+BehaviorParam_PC,102508100,1,stamina,40,scale,0.85,[131] al-Triana (erosion) _ one-handed entertainment 1
+BehaviorParam_PC,102508105,1,stamina,50,scale,0.85,BehaviorParam_PC 102508105
+BehaviorParam_PC,102508300,1,stamina,43,scale,0.85,[131] al-Triana (erosion) _ two-handed entertainment 1
+BehaviorParam_PC,102508305,1,stamina,53,scale,0.85,BehaviorParam_PC 102508305
+BehaviorParam_PC,102509000,1,stamina,25,scale,0.85,[135] Black Dragon Large Sword _ one hand usually 1
+BehaviorParam_PC,102509010,1,stamina,25,scale,0.85,[135] Black Dragon Large Sword _ one hand usually two
+BehaviorParam_PC,102509020,1,stamina,25,scale,0.85,[135] Black Dragon Large Sword _ one hand usually three
+BehaviorParam_PC,102509100,1,stamina,40,scale,0.85,[135] Black Dragon Big Sword _ one-handed entertainment 1
+BehaviorParam_PC,102509110,1,stamina,40,scale,0.85,[135] Black Dragon Large Sword _ one-handed Entertainment 2
+BehaviorParam_PC,102509200,1,stamina,30,scale,0.85,[135] Black Dragon Large Sword _ two hands usually one
+BehaviorParam_PC,102509210,1,stamina,30,scale,0.85,[135] Black Dragon Large Sword _ two hands usually 2
+BehaviorParam_PC,102509220,1,stamina,30,scale,0.85,[135] Black Dragon Large Sword _ two hands usually three
+BehaviorParam_PC,102509300,1,stamina,43,scale,0.85,[135] Black Dragon Large Sword _ two-handed entertainment 1
+BehaviorParam_PC,102513100,1,stamina,40,scale,0.85,Moonlight Greatsword - 1H Heavy #1
+BehaviorParam_PC,102513105,1,stamina,40,scale,0.85,Moonlight Greatsword - 1H Heavy #1 (Charged)
+BehaviorParam_PC,102513110,1,stamina,40,scale,0.85,Moonlight Greatsword - 1H Heavy #2
+BehaviorParam_PC,102513115,1,stamina,40,scale,0.85,Moonlight Greatsword - 1H Heavy #2 (Charged)
+BehaviorParam_PC,102513300,1,stamina,43,scale,0.85,Moonlight Greatsword - 2H Heavy #1
+BehaviorParam_PC,102513305,1,stamina,43,scale,0.85,Moonlight Greatsword - 2H Heavy #1 (Charged)
+BehaviorParam_PC,102513310,1,stamina,43,scale,0.85,Moonlight Greatsword - 2H Heavy #2
+BehaviorParam_PC,102513315,1,stamina,43,scale,0.85,Moonlight Greatsword - 2H Heavy #2 (Charged)
+BehaviorParam_PC,102516000,1,stamina,25,scale,0.85,Executioner's Greatsword - 1H Light #1
+BehaviorParam_PC,102516010,1,stamina,25,scale,0.85,Executioner's Greatsword - 1H Light #2
+BehaviorParam_PC,102516020,1,stamina,25,scale,0.85,Executioner's Greatsword - 1H Light #3
+BehaviorParam_PC,102516100,1,stamina,40,scale,0.85,Executioner's Greatsword
+BehaviorParam_PC,102516105,1,stamina,50,scale,0.85,Executioner's Greatsword
+BehaviorParam_PC,102516110,1,stamina,40,scale,0.85,Executioner's Greatsword
+BehaviorParam_PC,102516115,1,stamina,50,scale,0.85,Executioner's Greatsword
+BehaviorParam_PC,102516200,1,stamina,30,scale,0.85,Executioner's Greatsword
+BehaviorParam_PC,102516210,1,stamina,30,scale,0.85,Executioner's Greatsword
+BehaviorParam_PC,102516220,1,stamina,30,scale,0.85,Executioner's Greatsword
+BehaviorParam_PC,102516300,1,stamina,43,scale,0.85,Executioner's Greatsword
+BehaviorParam_PC,102516305,1,stamina,53,scale,0.85,Executioner's Greatsword
+BehaviorParam_PC,102516310,1,stamina,43,scale,0.85,Executioner's Greatsword
+BehaviorParam_PC,102516315,1,stamina,53,scale,0.85,Executioner's Greatsword
+BehaviorParam_PC,102517100,1,stamina,40,scale,0.85,Drakeblood Greatsword
+BehaviorParam_PC,102517105,1,stamina,50,scale,0.85,Drakeblood Greatsword
+BehaviorParam_PC,102517200,1,stamina,25,scale,0.85,Drakeblood Greatsword
+BehaviorParam_PC,102517210,1,stamina,25,scale,0.85,Drakeblood Greatsword
+BehaviorParam_PC,102517220,1,stamina,25,scale,0.85,Drakeblood Greatsword
+BehaviorParam_PC,102518100,1,stamina,40,scale,0.85,Onyx Blade
+BehaviorParam_PC,102518105,1,stamina,50,scale,0.85,Onyx Blade
+BehaviorParam_PC,102518110,1,stamina,40,scale,0.85,Onyx Blade
+BehaviorParam_PC,102518115,1,stamina,50,scale,0.85,Onyx Blade
+BehaviorParam_PC,102518300,1,stamina,43,scale,0.85,Onyx Blade
+BehaviorParam_PC,102518305,1,stamina,43,scale,0.85,Onyx Blade
+BehaviorParam_PC,102518310,1,stamina,43,scale,0.85,Onyx Blade
+BehaviorParam_PC,102518315,1,stamina,43,scale,0.85,Onyx Blade
+BehaviorParam_PC,102519000,1,stamina,25,scale,0.85,Gael's Greatsword
+BehaviorParam_PC,102519010,1,stamina,25,scale,0.85,Gael's Greatsword
+BehaviorParam_PC,102519020,1,stamina,25,scale,0.85,Gael's Greatsword
+BehaviorParam_PC,102519100,1,stamina,40,scale,0.85,Gael's Greatsword
+BehaviorParam_PC,102519105,1,stamina,50,scale,0.85,Gael's Greatsword
+BehaviorParam_PC,102519110,1,stamina,40,scale,0.85,Gael's Greatsword
+BehaviorParam_PC,102519115,1,stamina,50,scale,0.85,Gael's Greatsword
+BehaviorParam_PC,102519200,1,stamina,30,scale,0.85,Gael's Greatsword
+BehaviorParam_PC,102519210,1,stamina,30,scale,0.85,Gael's Greatsword
+BehaviorParam_PC,102519220,1,stamina,30,scale,0.85,Gael's Greatsword
+BehaviorParam_PC,102519300,1,stamina,43,scale,0.85,Gael's Greatsword
+BehaviorParam_PC,102519305,1,stamina,53,scale,0.85,Gael's Greatsword
+BehaviorParam_PC,102519310,1,stamina,43,scale,0.85,Gael's Greatsword
+BehaviorParam_PC,102519315,1,stamina,53,scale,0.85,Gael's Greatsword
+BehaviorParam_PC,102600000,1,stamina,36,scale,0.85,Greatsword - 1H Light #1
+BehaviorParam_PC,102600010,1,stamina,36,scale,0.85,Greatsword - 1H Light #2
+BehaviorParam_PC,102600020,1,stamina,36,scale,0.85,Greatsword - 1H Light #3
+BehaviorParam_PC,102600100,1,stamina,51,scale,0.85,Greatsword - 1H Heavy #1
+BehaviorParam_PC,102600105,1,stamina,61,scale,0.85,Greatsword - 1H Heavy #1 Max
+BehaviorParam_PC,102600110,1,stamina,51,scale,0.85,Greatsword - 1H Heavy #2
+BehaviorParam_PC,102600115,1,stamina,61,scale,0.85,Greatsword - 1H Heavy #2 Max
+BehaviorParam_PC,102600200,1,stamina,39,scale,0.85,Greatsword - 2H Light #1
+BehaviorParam_PC,102600210,1,stamina,39,scale,0.85,Greatsword - 2H Light #2
+BehaviorParam_PC,102600220,1,stamina,39,scale,0.85,Greatsword - 2H Light #3
+BehaviorParam_PC,102600300,1,stamina,52,scale,0.85,Greatsword - 2H Heavy #1
+BehaviorParam_PC,102600305,1,stamina,62,scale,0.85,Greatsword - 2H Heavy #1 Max
+BehaviorParam_PC,102600310,1,stamina,52,scale,0.85,Greatsword - 2H Heavy #2
+BehaviorParam_PC,102600315,1,stamina,62,scale,0.85,Greatsword - 2H Heavy #2 Max
+BehaviorParam_PC,102601100,1,stamina,51,scale,0.85,Greatsword - 1H Heavy #1
+BehaviorParam_PC,102601105,1,stamina,61,scale,0.85,Greatsword - 1H Heavy #1 Max
+BehaviorParam_PC,102601200,1,stamina,39,scale,0.85,Greatsword - 2H Light #1
+BehaviorParam_PC,102601210,1,stamina,36,scale,0.85,Greatsword - 2H Light #2
+BehaviorParam_PC,102601220,1,stamina,39,scale,0.85,Greatsword - 2H Light #3
+BehaviorParam_PC,102601300,1,stamina,52,scale,0.85,Greatsword - 2H Heavy #1
+BehaviorParam_PC,102601305,1,stamina,62,scale,0.85,Greatsword - 2H Heavy #1 Max
+BehaviorParam_PC,102602100,1,stamina,51,scale,0.85,Black Knight Greatsword - 1H Heavy #1
+BehaviorParam_PC,102602105,1,stamina,61,scale,0.85,Black Knight Greatsword - 1H Heavy #1 Max
+BehaviorParam_PC,102602200,1,stamina,39,scale,0.85,Black Knight Greatsword - 2H Light #1
+BehaviorParam_PC,102602210,1,stamina,36,scale,0.85,Black Knight Greatsword - 2H Light #2
+BehaviorParam_PC,102602220,1,stamina,39,scale,0.85,Black Knight Greatsword - 2H Light #3
+BehaviorParam_PC,102602300,1,stamina,52,scale,0.85,Black Knight Greatsword - 2H Heavy #1
+BehaviorParam_PC,102602305,1,stamina,62,scale,0.85,Black Knight Greatsword - 2H Heavy #1 Max
+BehaviorParam_PC,102603100,1,stamina,51,scale,0.85,Astora Greatsword - 1H Heavy #1
+BehaviorParam_PC,102603105,1,stamina,61,scale,0.85,Astora Greatsword - 1H Heavy #1 Max
+BehaviorParam_PC,102603300,1,stamina,52,scale,0.85,Astora Greatsword - 2H Heavy #1
+BehaviorParam_PC,102603305,1,stamina,62,scale,0.85,Astora Greatsword - 2H Heavy #1 Max
+BehaviorParam_PC,102604300,1,stamina,52,scale,0.85,Lorian's Greatsword - 2H Heavy #1
+BehaviorParam_PC,102604305,1,stamina,62,scale,0.85,Lorian's Greatsword
+BehaviorParam_PC,102605100,1,stamina,51,scale,0.85,Zweihander - 1H Heavy #1
+BehaviorParam_PC,102605105,1,stamina,61,scale,0.85,Zweihander - 1H Heavy #1 Max
+BehaviorParam_PC,102610000,1,stamina,36,scale,0.85,Fume Ultra Greatsword
+BehaviorParam_PC,102610010,1,stamina,36,scale,0.85,Fume Ultra Greatsword
+BehaviorParam_PC,102610020,1,stamina,36,scale,0.85,Fume Ultra Greatsword
+BehaviorParam_PC,102610100,1,stamina,51,scale,0.85,Fume Ultra Greatsword
+BehaviorParam_PC,102610105,1,stamina,61,scale,0.85,Fume Ultra Greatsword
+BehaviorParam_PC,102610110,1,stamina,51,scale,0.85,Fume Ultra Greatsword
+BehaviorParam_PC,102610115,1,stamina,61,scale,0.85,Fume Ultra Greatsword
+BehaviorParam_PC,102610200,1,stamina,39,scale,0.85,Fume Ultra Greatsword
+BehaviorParam_PC,102610210,1,stamina,36,scale,0.85,Fume Ultra Greatsword
+BehaviorParam_PC,102610220,1,stamina,39,scale,0.85,Fume Ultra Greatsword
+BehaviorParam_PC,102610300,1,stamina,52,scale,0.85,Fume Ultra Greatsword
+BehaviorParam_PC,102610305,1,stamina,62,scale,0.85,Fume Ultra Greatsword
+BehaviorParam_PC,102610310,1,stamina,52,scale,0.85,Fume Ultra Greatsword
+BehaviorParam_PC,102610315,1,stamina,62,scale,0.85,Fume Ultra Greatsword
+BehaviorParam_PC,102611105,1,stamina,61,scale,0.85,Profaned Greatsword
+BehaviorParam_PC,102611115,1,stamina,61,scale,0.85,Profaned Greatsword
+BehaviorParam_PC,102611300,1,stamina,52,scale,0.85,Profaned Greatsword
+BehaviorParam_PC,102611305,1,stamina,62,scale,0.85,Profaned Greatsword
+BehaviorParam_PC,102611315,1,stamina,62,scale,0.85,Profaned Greatsword
+BehaviorParam_PC,102612200,1,stamina,39,scale,0.85,BehaviorParam_PC 102612200
+BehaviorParam_PC,102612210,1,stamina,36,scale,0.85,BehaviorParam_PC 102612210
+BehaviorParam_PC,102612220,1,stamina,39,scale,0.85,BehaviorParam_PC 102612220
+BehaviorParam_PC,102612300,1,stamina,52,scale,0.85,BehaviorParam_PC 102612300
+BehaviorParam_PC,102612305,1,stamina,62,scale,0.85,BehaviorParam_PC 102612305
+BehaviorParam_PC,102613300,1,stamina,52,scale,0.85,Lothric Knight Greatsword
+BehaviorParam_PC,102613305,1,stamina,62,scale,0.85,Lothric Knight Greatsword
+BehaviorParam_PC,102614000,1,stamina,36,scale,0.85,Cathedral Knight Greatsword
+BehaviorParam_PC,102614010,1,stamina,36,scale,0.85,Cathedral Knight Greatsword
+BehaviorParam_PC,102614020,1,stamina,36,scale,0.85,Cathedral Knight Greatsword
+BehaviorParam_PC,102614100,1,stamina,51,scale,0.85,Cathedral Knight Greatsword
+BehaviorParam_PC,102614105,1,stamina,61,scale,0.85,Cathedral Knight Greatsword
+BehaviorParam_PC,102614110,1,stamina,51,scale,0.85,Cathedral Knight Greatsword
+BehaviorParam_PC,102614115,1,stamina,61,scale,0.85,Cathedral Knight Greatsword
+BehaviorParam_PC,102614200,1,stamina,39,scale,0.85,Cathedral Knight Greatsword
+BehaviorParam_PC,102614210,1,stamina,36,scale,0.85,Cathedral Knight Greatsword
+BehaviorParam_PC,102614220,1,stamina,39,scale,0.85,Cathedral Knight Greatsword
+BehaviorParam_PC,102614300,1,stamina,52,scale,0.85,Cathedral Knight Greatsword
+BehaviorParam_PC,102614305,1,stamina,62,scale,0.85,Cathedral Knight Greatsword
+BehaviorParam_PC,102614310,1,stamina,52,scale,0.85,Cathedral Knight Greatsword
+BehaviorParam_PC,102614315,1,stamina,62,scale,0.85,Cathedral Knight Greatsword
+BehaviorParam_PC,102697000,1,stamina,36,scale,0.85,BehaviorParam_PC 102697000
+BehaviorParam_PC,102697010,1,stamina,36,scale,0.85,BehaviorParam_PC 102697010
+BehaviorParam_PC,102697020,1,stamina,36,scale,0.85,BehaviorParam_PC 102697020
+BehaviorParam_PC,102697100,1,stamina,51,scale,0.85,BehaviorParam_PC 102697100
+BehaviorParam_PC,102697110,1,stamina,51,scale,0.85,BehaviorParam_PC 102697110
+BehaviorParam_PC,102697200,1,stamina,39,scale,0.85,BehaviorParam_PC 102697200
+BehaviorParam_PC,102697210,1,stamina,39,scale,0.85,BehaviorParam_PC 102697210
+BehaviorParam_PC,102697220,1,stamina,39,scale,0.85,BehaviorParam_PC 102697220
+BehaviorParam_PC,102697300,1,stamina,52,scale,0.85,BehaviorParam_PC 102697300
+BehaviorParam_PC,102698000,1,stamina,36,scale,0.85,BehaviorParam_PC 102698000
+BehaviorParam_PC,102698010,1,stamina,36,scale,0.85,BehaviorParam_PC 102698010
+BehaviorParam_PC,102698020,1,stamina,36,scale,0.85,BehaviorParam_PC 102698020
+BehaviorParam_PC,102698100,1,stamina,51,scale,0.85,BehaviorParam_PC 102698100
+BehaviorParam_PC,102698200,1,stamina,39,scale,0.85,BehaviorParam_PC 102698200
+BehaviorParam_PC,102698210,1,stamina,39,scale,0.85,BehaviorParam_PC 102698210
+BehaviorParam_PC,102698220,1,stamina,39,scale,0.85,BehaviorParam_PC 102698220
+BehaviorParam_PC,102698300,1,stamina,52,scale,0.85,BehaviorParam_PC 102698300
+BehaviorParam_PC,102699000,1,stamina,36,scale,0.85,BehaviorParam_PC 102699000
+BehaviorParam_PC,102699010,1,stamina,36,scale,0.85,BehaviorParam_PC 102699010
+BehaviorParam_PC,102699020,1,stamina,36,scale,0.85,BehaviorParam_PC 102699020
+BehaviorParam_PC,102699100,1,stamina,51,scale,0.85,BehaviorParam_PC 102699100
+BehaviorParam_PC,102699200,1,stamina,39,scale,0.85,BehaviorParam_PC 102699200
+BehaviorParam_PC,102699210,1,stamina,39,scale,0.85,BehaviorParam_PC 102699210
+BehaviorParam_PC,102699220,1,stamina,39,scale,0.85,BehaviorParam_PC 102699220
+BehaviorParam_PC,102699300,1,stamina,52,scale,0.85,BehaviorParam_PC 102699300
+BehaviorParam_PC,103200000,1,stamina,43,scale,0.85,Greataxe - 1H Light #1
+BehaviorParam_PC,103200010,1,stamina,43,scale,0.85,Greataxe - 1H Light #2
+BehaviorParam_PC,103200020,1,stamina,43,scale,0.85,Greataxe - 1H Light #3
+BehaviorParam_PC,103200100,1,stamina,58,scale,0.85,Greataxe - 1H Heavy #1
+BehaviorParam_PC,103200105,1,stamina,68,scale,0.85,Greataxe - 1H Heavy #1 Max
+BehaviorParam_PC,103200110,1,stamina,58,scale,0.85,Greataxe - 1H Heavy #2
+BehaviorParam_PC,103200115,1,stamina,68,scale,0.85,Greataxe - 1H Heavy #2 Max
+BehaviorParam_PC,103200200,1,stamina,45,scale,0.85,Greataxe - 2H Light #1
+BehaviorParam_PC,103200210,1,stamina,45,scale,0.85,Greataxe - 2H Light #2
+BehaviorParam_PC,103200220,1,stamina,45,scale,0.85,Greataxe - 2H Light #3
+BehaviorParam_PC,103200300,1,stamina,58,scale,0.85,Greataxe - 2H Heavy #1
+BehaviorParam_PC,103200305,1,stamina,68,scale,0.85,Greataxe - 2H Heavy #1 Max
+BehaviorParam_PC,103200310,1,stamina,58,scale,0.85,Greataxe - 2H Heavy #2
+BehaviorParam_PC,103200315,1,stamina,68,scale,0.85,Greataxe - 2H Heavy #2 Max
+BehaviorParam_PC,103201000,1,stamina,43,scale,0.85,[106] Large axe of the Dragon King _ one hand usually 1
+BehaviorParam_PC,103201010,1,stamina,43,scale,0.85,[106] Large axe of the Dragon King _ one hand usually 2
+BehaviorParam_PC,103201020,1,stamina,43,scale,0.85,[106] Large axe of the Dragon King _ one hand usually three
+BehaviorParam_PC,103201100,1,stamina,58,scale,0.85,"[106] Big axe of the Dragon King, one hand entertainment 1"
+BehaviorParam_PC,103201110,1,stamina,58,scale,0.85,"[106] Big axe of the Dragon King, one hand entertainment 2"
+BehaviorParam_PC,103201200,1,stamina,45,scale,0.85,[106] Large ax of the Dragon King _ Two hands usually one
+BehaviorParam_PC,103201210,1,stamina,45,scale,0.85,[106] Large axe of the Dragon King _ Two hands usually
+BehaviorParam_PC,103201220,1,stamina,45,scale,0.85,[106] Large axe of the Dragon King _ Two hands usually three
+BehaviorParam_PC,103201300,1,stamina,58,scale,0.85,[106] Large axe of the Dragon King _ two-handed entertainment 1
+BehaviorParam_PC,103201310,1,stamina,58,scale,0.85,[106] Large ax of the Dragon King _ two-handed entertainment
+BehaviorParam_PC,103202000,1,stamina,43,scale,0.85,[105] Demon Large ax _ one hand usually 1
+BehaviorParam_PC,103202010,1,stamina,43,scale,0.85,[105] Daemon Large ax _ one hand usually two
+BehaviorParam_PC,103202020,1,stamina,43,scale,0.85,[105] Daemon Large ax _ one hand usually three
+BehaviorParam_PC,103202100,1,stamina,58,scale,0.85,[105] Demon's Large axe _ one-handed entertainment 1
+BehaviorParam_PC,103202110,1,stamina,58,scale,0.85,[105] Demon's Large axe _ one-handed Entertainment 2
+BehaviorParam_PC,103202200,1,stamina,45,scale,0.85,[105] Demon Large Axe _ Two hands usually one
+BehaviorParam_PC,103202210,1,stamina,45,scale,0.85,[105] Demon Large Axe _ Two hands usually 2
+BehaviorParam_PC,103202220,1,stamina,45,scale,0.85,[105] Demon Large Axe _ Two hands usually three
+BehaviorParam_PC,103202300,1,stamina,58,scale,0.85,[105] Demon's Great axe _ two-handed entertainment 1
+BehaviorParam_PC,103202310,1,stamina,58,scale,0.85,[105] Demon's Large axe _ two-handed Entertainment 2
+BehaviorParam_PC,103203000,1,stamina,43,scale,0.85,Black Knight's Greataxe - 1H Light #1
+BehaviorParam_PC,103203010,1,stamina,43,scale,0.85,Black Knight's Greataxe - 1H Light #2
+BehaviorParam_PC,103203020,1,stamina,43,scale,0.85,Black Knight's Greataxe - 1H Light #3
+BehaviorParam_PC,103203100,1,stamina,58,scale,0.85,Black Knight's Greataxe - 1H Heavy #1
+BehaviorParam_PC,103203105,1,stamina,68,scale,0.85,Black Knight's Greataxe - 1H Heavy #1 Max
+BehaviorParam_PC,103203110,1,stamina,58,scale,0.85,Black Knight's Greataxe - 1H Heavy #2
+BehaviorParam_PC,103203115,1,stamina,68,scale,0.85,Black Knight's Greataxe - 1H Heavy #2 Max
+BehaviorParam_PC,103203200,1,stamina,45,scale,0.85,Black Knight's Greataxe - 2H Light #1
+BehaviorParam_PC,103203210,1,stamina,45,scale,0.85,Black Knight's Greataxe - 2H Light #2
+BehaviorParam_PC,103203220,1,stamina,45,scale,0.85,Black Knight's Greataxe - 2H Light #3
+BehaviorParam_PC,103203300,1,stamina,58,scale,0.85,Black Knight's Greataxe - 2H Heavy #1
+BehaviorParam_PC,103203305,1,stamina,68,scale,0.85,Black Knight's Greataxe - 2H Heavy #1 Max
+BehaviorParam_PC,103203310,1,stamina,58,scale,0.85,Black Knight's Greataxe - 2H Heavy #2
+BehaviorParam_PC,103203315,1,stamina,68,scale,0.85,Black Knight's Greataxe - 2H Heavy #2 Max
+BehaviorParam_PC,103204000,1,stamina,43,scale,0.85,[133] Dogu Celts _ one-handed usually 1
+BehaviorParam_PC,103204010,1,stamina,43,scale,0.85,[133] Dogu Celts _ one hand usually two
+BehaviorParam_PC,103204020,1,stamina,43,scale,0.85,[133] Dogu Celts _ one hand usually three
+BehaviorParam_PC,103204100,1,stamina,58,scale,0.85,[133] Dogu Celts _ one-handed entertainment 1
+BehaviorParam_PC,103204110,1,stamina,58,scale,0.85,[133] Dogu Celts _ one-handed Entertainment 2
+BehaviorParam_PC,103204200,1,stamina,45,scale,0.85,[133] Dogu Celts _ Two hands usually one
+BehaviorParam_PC,103204210,1,stamina,45,scale,0.85,[133] Dogu Celts _ Two hands usually 2
+BehaviorParam_PC,103204220,1,stamina,45,scale,0.85,[133] Dogu Celts _ Two hands usually three
+BehaviorParam_PC,103204300,1,stamina,58,scale,0.85,[133] Dogu Celts _ two-handed entertainment 1
+BehaviorParam_PC,103204310,1,stamina,58,scale,0.85,[133] Dogu Celts _ two-handed Entertainment 2
+BehaviorParam_PC,103210000,1,stamina,43,scale,0.85,Yhorm's Great Machete
+BehaviorParam_PC,103210010,1,stamina,43,scale,0.85,Yhorm's Great Machete
+BehaviorParam_PC,103210020,1,stamina,43,scale,0.85,Yhorm's Great Machete
+BehaviorParam_PC,103210100,1,stamina,58,scale,0.85,Yhorm's Great Machete
+BehaviorParam_PC,103210105,1,stamina,68,scale,0.85,Yhorm's Great Machete
+BehaviorParam_PC,103210110,1,stamina,58,scale,0.85,Yhorm's Great Machete
+BehaviorParam_PC,103210115,1,stamina,68,scale,0.85,Yhorm's Great Machete
+BehaviorParam_PC,103210200,1,stamina,45,scale,0.85,Yhorm's Great Machete
+BehaviorParam_PC,103210210,1,stamina,45,scale,0.85,Yhorm's Great Machete
+BehaviorParam_PC,103210220,1,stamina,45,scale,0.85,Yhorm's Great Machete
+BehaviorParam_PC,103210300,1,stamina,58,scale,0.85,Yhorm's Great Machete
+BehaviorParam_PC,103210305,1,stamina,68,scale,0.85,Yhorm's Great Machete
+BehaviorParam_PC,103210310,1,stamina,58,scale,0.85,Yhorm's Great Machete
+BehaviorParam_PC,103210315,1,stamina,68,scale,0.85,Yhorm's Great Machete
+BehaviorParam_PC,103213000,1,stamina,43,scale,0.85,Great Machete
+BehaviorParam_PC,103213010,1,stamina,43,scale,0.85,Great Machete
+BehaviorParam_PC,103213020,1,stamina,43,scale,0.85,Great Machete
+BehaviorParam_PC,103213100,1,stamina,58,scale,0.85,Great Machete
+BehaviorParam_PC,103213105,1,stamina,68,scale,0.85,Great Machete
+BehaviorParam_PC,103213110,1,stamina,58,scale,0.85,Great Machete
+BehaviorParam_PC,103213115,1,stamina,68,scale,0.85,Great Machete
+BehaviorParam_PC,103213200,1,stamina,45,scale,0.85,Great Machete
+BehaviorParam_PC,103213210,1,stamina,45,scale,0.85,Great Machete
+BehaviorParam_PC,103213220,1,stamina,45,scale,0.85,Great Machete
+BehaviorParam_PC,103213300,1,stamina,58,scale,0.85,Great Machete
+BehaviorParam_PC,103213305,1,stamina,68,scale,0.85,Great Machete
+BehaviorParam_PC,103213310,1,stamina,58,scale,0.85,Great Machete
+BehaviorParam_PC,103213315,1,stamina,68,scale,0.85,Great Machete
+BehaviorParam_PC,103500000,1,stamina,36,scale,0.85,Great Mace - 1H Light #1
+BehaviorParam_PC,103500010,1,stamina,36,scale,0.85,Great Mace - 1H Light #2
+BehaviorParam_PC,103500020,1,stamina,36,scale,0.85,Great Mace - 1H Light #3
+BehaviorParam_PC,103500100,1,stamina,51,scale,0.85,Great Mace - 1H Heavy #1
+BehaviorParam_PC,103500105,1,stamina,61,scale,0.85,Great Mace - 1H Heavy #1 Max
+BehaviorParam_PC,103500110,1,stamina,51,scale,0.85,Great Mace - 1H Heavy #2
+BehaviorParam_PC,103500115,1,stamina,61,scale,0.85,Great Mace - 1H Heavy #2 Max
+BehaviorParam_PC,103500200,1,stamina,39,scale,0.85,Great Mace - 2H Light #1
+BehaviorParam_PC,103500210,1,stamina,39,scale,0.85,Great Mace - 2H Light #2
+BehaviorParam_PC,103500220,1,stamina,39,scale,0.85,Great Mace - 2H Light #3
+BehaviorParam_PC,103500300,1,stamina,52,scale,0.85,Great Mace - 2H Heavy #1
+BehaviorParam_PC,103500305,1,stamina,62,scale,0.85,Great Mace - 2H Heavy #1 Max
+BehaviorParam_PC,103500310,1,stamina,52,scale,0.85,Great Mace - 2H Heavy #2
+BehaviorParam_PC,103500315,1,stamina,62,scale,0.85,Great Mace - 2H Heavy #2 Max
+BehaviorParam_PC,103502000,1,stamina,36,scale,0.85,[124] Bango soldiers _ one hand usually 1
+BehaviorParam_PC,103502010,1,stamina,36,scale,0.85,[124] Bango soldiers _ one hand usually two
+BehaviorParam_PC,103502020,1,stamina,36,scale,0.85,[124] Bango soldiers _ one hand usually three
+BehaviorParam_PC,103502100,1,stamina,51,scale,0.85,[124] Bango soldier _ one-handed entertainment 1
+BehaviorParam_PC,103502110,1,stamina,51,scale,0.85,[124] Bango soldier _ one-handed Entertainment 2
+BehaviorParam_PC,103502200,1,stamina,39,scale,0.85,[124] Bango soldiers _ Two hands usually one
+BehaviorParam_PC,103502210,1,stamina,39,scale,0.85,[124] Bango soldiers _ Two hands usually 2
+BehaviorParam_PC,103502220,1,stamina,39,scale,0.85,[124] Bango soldiers _ Two hands usually three
+BehaviorParam_PC,103502300,1,stamina,52,scale,0.85,[124] Bango soldiers _ Both hands 1_ Center
+BehaviorParam_PC,103502310,1,stamina,52,scale,0.85,[124] Bango soldiers _ two-handed Entertainment 2
+BehaviorParam_PC,103503100,1,stamina,51,scale,0.85,Smough's Great Hammer - 1H Heavy #1
+BehaviorParam_PC,103503105,1,stamina,61,scale,0.85,Smough's Great Hammer - 1H Heavy #1 Max
+BehaviorParam_PC,103503300,1,stamina,52,scale,0.85,Smough's Great Hammer - 2H Heavy #1
+BehaviorParam_PC,103503305,1,stamina,62,scale,0.85,Smough's Great Hammer - 2H Heavy #1 Max
+BehaviorParam_PC,103506100,1,stamina,51,scale,0.85,Large Club - 1H Heavy #1
+BehaviorParam_PC,103506105,1,stamina,61,scale,0.85,Large Club - 1H Heavy #1 Max
+BehaviorParam_PC,103506300,1,stamina,52,scale,0.85,Large Club - 2H Heavy #1
+BehaviorParam_PC,103506305,1,stamina,62,scale,0.85,Large Club - 2H Heavy #1 Max
+BehaviorParam_PC,103507100,1,stamina,51,scale,0.85,Great Club - 1H Heavy #1
+BehaviorParam_PC,103507105,1,stamina,61,scale,0.85,Great Club - 1H Heavy #1 Max
+BehaviorParam_PC,103507300,1,stamina,52,scale,0.85,Great Club - 2H Heavy #1
+BehaviorParam_PC,103507305,1,stamina,62,scale,0.85,Great Club - 2H Heavy #1 Max
+BehaviorParam_PC,103520000,1,stamina,36,scale,0.85,Pickaxe - 1H Light #1
+BehaviorParam_PC,103520010,1,stamina,36,scale,0.85,Pickaxe - 1H Light #2
+BehaviorParam_PC,103520020,1,stamina,36,scale,0.85,Pickaxe - 1H Light #3
+BehaviorParam_PC,103520100,1,stamina,51,scale,0.85,Pickaxe - 1H Heavy #1
+BehaviorParam_PC,103520105,1,stamina,61,scale,0.85,Pickaxe - 1H Heavy #1 Max
+BehaviorParam_PC,103520110,1,stamina,51,scale,0.85,Pickaxe - 1H Heavy #2
+BehaviorParam_PC,103520115,1,stamina,61,scale,0.85,Pickaxe - 1H Heavy #2 Max
+BehaviorParam_PC,103520200,1,stamina,39,scale,0.85,Pickaxe - 2H Light #1
+BehaviorParam_PC,103520210,1,stamina,39,scale,0.85,Pickaxe - 2H Light #2
+BehaviorParam_PC,103520220,1,stamina,39,scale,0.85,Pickaxe - 2H Light #3
+BehaviorParam_PC,103520300,1,stamina,52,scale,0.85,Pickaxe - 2H Heavy #1
+BehaviorParam_PC,103520305,1,stamina,62,scale,0.85,Pickaxe - 2H Heavy #1 Max
+BehaviorParam_PC,103520310,1,stamina,52,scale,0.85,Pickaxe - 2H Heavy #2
+BehaviorParam_PC,103520315,1,stamina,62,scale,0.85,Pickaxe - 2H Heavy #2 Max
+BehaviorParam_PC,105100000,1,stamina,29,scale,0.85,Carthus Curved Greatsword - 1H Light #1
+BehaviorParam_PC,105100010,1,stamina,29,scale,0.85,Carthus Curved Greatsword - 1H Light #2
+BehaviorParam_PC,105100020,1,stamina,29,scale,0.85,Carthus Curved Greatsword - 1H Light #3
+BehaviorParam_PC,105100100,1,stamina,44,scale,0.85,Carthus Curved Greatsword - 1H Heavy #1
+BehaviorParam_PC,105100105,1,stamina,54,scale,0.85,Carthus Curved Greatsword - 1H Heavy #1 Max
+BehaviorParam_PC,105100110,1,stamina,44,scale,0.85,Carthus Curved Greatsword - 1H Heavy #2
+BehaviorParam_PC,105100115,1,stamina,54,scale,0.85,Carthus Curved Greatsword - 1H Heavy #2 Max
+BehaviorParam_PC,105100200,1,stamina,34,scale,0.85,Carthus Curved Greatsword - 2H Light #1
+BehaviorParam_PC,105100210,1,stamina,34,scale,0.85,Carthus Curved Greatsword - 2H Light #2
+BehaviorParam_PC,105100220,1,stamina,34,scale,0.85,Carthus Curved Greatsword - 2H Light #3
+BehaviorParam_PC,105100300,1,stamina,47,scale,0.85,Carthus Curved Greatsword - 2H Heavy #1
+BehaviorParam_PC,105100305,1,stamina,57,scale,0.85,Carthus Curved Greatsword - 2H Heavy #1 Max
+BehaviorParam_PC,105100310,1,stamina,47,scale,0.85,Carthus Curved Greatsword - 2H Heavy #2
+BehaviorParam_PC,105100315,1,stamina,57,scale,0.85,Carthus Curved Greatsword - 2H Heavy #1 Max
+BehaviorParam_PC,105101000,1,stamina,29,scale,0.85,[116] Tomb King Song Sword _ one hand usually 1
+BehaviorParam_PC,105101010,1,stamina,29,scale,0.85,[116] Tomb King Song Sword _ one hand usually two
+BehaviorParam_PC,105101020,1,stamina,29,scale,0.85,[116] Tomb King Song Sword _ one hand usually three
+BehaviorParam_PC,105101100,1,stamina,44,scale,0.85,[116] Tomb King Song Sword _ one-handed entertainment 1
+BehaviorParam_PC,105101110,1,stamina,44,scale,0.85,[116] Tomb King Song Sword _ one-handed Entertainment 2
+BehaviorParam_PC,105101200,1,stamina,34,scale,0.85,[116] Tomb King Song Sword _ Two Hands usually one
+BehaviorParam_PC,105101210,1,stamina,34,scale,0.85,[116] Tomb King Song Sword _ Two Hands usually 2
+BehaviorParam_PC,105101220,1,stamina,34,scale,0.85,[116] Tomb King Song Sword _ Two Hands usually three
+BehaviorParam_PC,105101300,1,stamina,47,scale,0.85,[116] Tomb King Song Sword _ two-handed entertainment 1
+BehaviorParam_PC,105101310,1,stamina,47,scale,0.85,[116] Tomb King Song Sword _ two-handed Entertainment 2

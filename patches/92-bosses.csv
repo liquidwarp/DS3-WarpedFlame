@@ -1,0 +1,35 @@
+Table,Id,Occurrence,Field,Expect,Operation,Value,Label
+SpEffectParam,221300,1,maxHpRate,2.2,scale,0.33,Champion's Gravetender / 4500860
+SpEffectParam,221800,1,maxHpRate,2.6,scale,0.33,Halflight - Enemy - The Ringed City / 5100800
+NpcParam,132000,1,hp,1757,scale,0.33,Crystal Sage / 3300850
+NpcParam,209000,1,hp,2196,scale,0.33,"Oceiros, the Consumed King / 3000830 3600800"
+NpcParam,224000,1,hp,1190,scale,0.33,Vordt of the Boreal Valley / 3000800
+NpcParam,304000,1,hp,830,scale,0.33,Abyss Watcher - Main / 3300801
+NpcParam,305000,1,hp,1952,scale,0.33,Old Demon King / 3800830
+NpcParam,314100,1,hp,1763,scale,0.33,Ancient Wyvern / 3200800
+NpcParam,316000,1,hp,1244,scale,0.33,Dragonslayer Armour / 3010800
+NpcParam,501000,1,hp,1590,scale,0.33,Nameless King / 3200851
+NpcParam,502001,1,hp,1342,scale,0.33,Demon in Pain / 5000801
+NpcParam,502002,1,hp,1342,scale,0.33,Demon from Below / 5000802
+NpcParam,503000,1,hp,1025,scale,0.33,King of the Storm / 3200850
+NpcParam,511000,1,hp,1037,scale,0.33,Iudex Gundyr / 4000800
+NpcParam,511100,1,hp,1451,scale,0.33,Champion Gundyr / 4000830
+NpcParam,514000,1,hp,1952,scale,0.33,Pontiff Sulyvahn / 3700850
+NpcParam,515000,1,hp,1525,scale,0.33,"Aldrich, Devourer of Gods / 3700800"
+NpcParam,516000,1,hp,7052,scale,0.33,High Lord Wolnir / 3800800
+NpcParam,518000,1,hp,4270,scale,0.33,Curse-rotted Greatwood / 3100800
+NpcParam,522000,1,hp,2562,scale,0.33,Deacons of the Deep / 3500800
+NpcParam,525000,1,hp,976,scale,0.33,"Lorian, Elder Prince / 3410832"
+NpcParam,525001,1,hp,781,scale,0.33,"Lorian, Elder Prince - Heatup / 3410830"
+NpcParam,525100,1,hp,1318,scale,0.33,"Lothric, Younger Prince / 3410831"
+NpcParam,526000,1,hp,10370,scale,0.33,Yhorm the Giant / 3900800
+NpcParam,527000,1,hp,1649,scale,0.33,Dancer of the Boreal Valley / 3000899
+NpcParam,528000,1,hp,1452,scale,0.33,Soul of Cinder / 4100800
+NpcParam,601000,1,hp,1405,scale,0.33,Father Ariandel / 4500803
+NpcParam,601001,1,hp,1601,scale,0.33,Father Ariandel - Heat Up / 4500802
+NpcParam,602000,1,hp,1089,scale,0.33,Sister Friede - First Stage / 4500801
+NpcParam,602001,1,hp,1537,scale,0.33,Sister Friede - Second/Final Stage / 4500800
+NpcParam,603001,1,hp,939,scale,0.33,Gravetender's Greatwolf - Heatup / 4500861
+NpcParam,620000,1,hp,2776,scale,0.33,Slave Knight Gael - Main / 5110800
+NpcParam,620100,1,hp,1031,scale,0.33,Slave Knight Gael / 5110801
+NpcParam,621100,1,hp,2928,scale,0.33,Darkeater Midir / 5100850
